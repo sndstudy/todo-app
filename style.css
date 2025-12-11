@@ -258,6 +258,11 @@ body {
     opacity: 1;
 }
 
+.actions {
+    display: flex;
+    gap: 4px;
+}
+
 .delete-btn:hover {
     background: rgba(239, 68, 68, 0.1);
 }
